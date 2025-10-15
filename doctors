@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors - SlimChennai</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#6366f1',
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .doctor-card:hover {
+            transform: translateY(-5px);
+        }
+        .doctor-card {
+            transition: all 0.3s ease;
+        }
+        .transition-slow {
+            transition: all 0.5s ease;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i data-feather="activity" class="text-primary h-8 w-8"></i>
+                    <span class="text-xl font-bold text-primary">SlimChennai</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition-slow">Home</a>
+                    <a href="programs.html" class="text-gray-600 hover:text-primary transition-slow">Programs</a>
+                    <a href="doctors.html" class="text-primary font-medium border-b-2 border-primary pb-1">Doctors</a>
+                    <a href="success.html" class="text-gray-600 hover:text-primary transition-slow">Success Stories</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-primary transition-slow">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i data-feather="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div class="md:hidden hidden flex-col mt-4 space-y-2" id="mobile-menu">
+                <a href="index.html" class="px-3 py-2 hover:bg-blue-50 rounded">Home</a>
+                <a href="programs.html" class="px-3 py-2 hover:bg-blue-50 rounded">Programs</a>
+                <a href="doctors.html" class="px-3 py-2 bg-blue-50 text-primary rounded">Doctors</a>
+                <a href="success.html" class="px-3 py-2 hover:bg-blue-50 rounded">Success Stories</a>
+                <a href="contact.html" class="px-3 py-2 hover:bg-blue-50 rounded">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Meet Our Medical Team</h1>
+            <p class="text-xl max-w-2xl mx-auto">Certified specialists dedicated to helping you achieve sustainable weight loss</p>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4 text-gray-800">Our Weight Loss Specialists</h2>
+                <p class="text-gray-600">Our team of doctors bring decades of combined experience in obesity medicine, nutrition, and lifestyle management.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="doctor-card bg-gray-50 rounded-xl overflow-hidden shadow-md">
+                    <img src="http://static.photos/people/640x360/301" alt="Dr. Aravind" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1 text-gray-800">Dr. Aravind Kumar</h3>
+                        <p class="text-primary font-medium mb-3">Obesity Specialist</p>
+                        <p class="text-gray-600 mb-4">MBBS, MD (General Medicine), Diploma in Diabetes</p>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">15+ years</span>
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">Metabolic Health</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card bg-gray-50 rounded-xl overflow-hidden shadow-md">
+                    <img src="http://static.photos/people/640x360/302" alt="Dr. Priya" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1 text-gray-800">Dr. Priya Sharma</h3>
+                        <p class="text-primary font-medium mb-3">Nutrition Specialist</p>
+                        <p class="text-gray-600 mb-4">MSc (Nutrition), PhD (Dietetics), Certified Diabetes Educator</p>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">12+ years</span>
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">Indian Diets</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card bg-gray-50 rounded-xl overflow-hidden shadow-md">
+                    <img src="http://static.photos/people/640x360/303" alt="Dr. Rajan" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1 text-gray-800">Dr. Rajan Iyer</h3>
+                        <p class="text-primary font-medium mb-3">Endocrinologist</p>
+                        <p class="text-gray-600 mb-4">MBBS, MD (Endocrinology), Fellowship in Obesity Medicine</p>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">18+ years</span>
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">Hormonal Balance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card bg-gray-50 rounded-xl overflow-hidden shadow-md">
+                    <img src="http://static.photos/people/640x360/304" alt="Dr. Ananya" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1 text-gray-800">Dr. Ananya Reddy</h3>
+                        <p class="text-primary font-medium mb-3">Bariatric Physician</p>
+                        <p class="text-gray-600 mb-4">MBBS, MS (General Surgery), Fellowship in Bariatrics</p>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">10+ years</span>
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">Surgical Options</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card bg-gray-50 rounded-xl overflow-hidden shadow-md">
+                    <img src="http://static.photos/people/640x360/305" alt="Dr. Sameer" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1 text-gray-800">Dr. Sameer Khan</h3>
+                        <p class="text-primary font-medium mb-3">Exercise Physiologist</p>
+                        <p class="text-gray-600 mb-4">MSc (Sports Science), Certified Personal Trainer</p>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">8+ years</span>
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">Fitness Plans</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card bg-gray-50 rounded-xl overflow-hidden shadow-md">
+                    <img src="http://static.photos/people/640x360/306" alt="Dr. Meera" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1 text-gray-800">Dr. Meera Krishnan</h3>
+                        <p class="text-primary font-medium mb-3">Clinical Psychologist</p>
+                        <p class="text-gray-600 mb-4">MA (Psychology), PhD (Behavioral Medicine)</p>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">14+ years</span>
+                            <span class="bg-blue-100 text-primary text-xs px-2 py-1 rounded">Mindset Coaching</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Approach -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Our Team Approach</h2>
+                <div class="bg-white rounded-xl shadow-md p-8">
+                    <div class="flex flex-col md:flex-row items-center mb-6">
+                        <div class="md:w-1/3 mb-4 md:mb-0">
+                            <img src="http://static.photos/medical/640x360/201" alt="Team" class="rounded-lg w-full">
+                        </div>
+                        <div class="md:w-2/3 md:pl-8">
+                            <h3 class="text-xl font-bold mb-3 text-gray-800">Collaborative Care for Better Results</h3>
+                            <p class="text-gray-600 mb-4">At SlimChennai, we believe in a multidisciplinary approach to weight loss. Your care team will include specialists from different fields working together to address all aspects of your weight management.</p>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="text-primary mr-2 mt-1 flex-shrink-0"></i>
+                                    <span>Regular case conferences to review your progress</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="text-primary mr-2 mt-1 flex-shrink-0"></i>
+                                    <span>Coordinated care plans that address all your needs</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-feather="check" class="text-primary mr-2 mt-1 flex-shrink-0"></i>
+                                    <span>Shared medical records for seamless communication</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 border border-primary rounded-lg p-4">
+                        <div class="flex">
+                            <i data-feather="info" class="text-primary mr-3 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Our Medical Advisory Board</h4>
+                                <p class="text-gray-600">All our weight loss protocols are reviewed and approved by our medical advisory board consisting of senior endocrinologists, cardiologists and nutrition researchers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Credentials</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="text-center">
+                    <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="award" class="text-primary h-8 w-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Certifications</h3>
+                    <p class="text-gray-600">All our doctors hold relevant board certifications in their specialties and participate in continuing medical education.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="book" class="text-primary h-8 w-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Research</h3>
+                    <p class="text-gray-600">Our team has published numerous papers on obesity management in Indian populations in peer-reviewed journals.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="heart" class="text-primary h-8 w-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Experience</h3>
+                    <p class="text-gray-600">Combined, our doctors have helped over 10,000 patients achieve their weight loss goals in Chennai.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Meet Our Doctors?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Schedule your first consultation with one of our weight loss specialists today.</p>
+            <a href="contact.html" class="inline-block bg-white text-primary font-bold px-8 py-3 rounded-lg shadow-lg hover:bg-gray-100 transition-slow">Book Your Appointment</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="activity" class="text-primary h-8 w-8"></i>
+                        <span class="text-xl font-bold">SlimChennai</span>
+                    </div>
+                    <p class="text-gray-400">Medically supervised weight loss programs in Chennai since 2015.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-slow">Home</a></li>
+                        <li><a href="programs.html" class="text-gray-400 hover:text-white transition-slow">Programs</a></li>
+                        <li><a href="doctors.html" class="text-gray-400 hover:text-white transition-slow">Our Doctors</a></li>
+                        <li><a href="success.html" class="text-gray-400 hover:text-white transition-slow">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="mr-2 h-4 w-4"></i>
+                            <span class="text-gray-400">No. 12, Health Street, Chennai</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 h-4 w-4"></i>
+                            <span class="text-gray-400">+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 h-4 w-4"></i>
+                            <span class="text-gray-400">info@slimchennai.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="youtube"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <a href="contact.html" class="inline-block bg-primary text-white font-bold px-4 py-2 rounded-lg hover:bg-blue-600 transition-slow">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 SlimChennai. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+
+        // Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
