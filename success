@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success Stories - SlimChennai</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#6366f1',
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        .transition-slow {
+            transition: all 0.5s ease;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i data-feather="activity" class="text-primary h-8 w-8"></i>
+                    <span class="text-xl font-bold text-primary">SlimChennai</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition-slow">Home</a>
+                    <a href="programs.html" class="text-gray-600 hover:text-primary transition-slow">Programs</a>
+                    <a href="doctors.html" class="text-gray-600 hover:text-primary transition-slow">Doctors</a>
+                    <a href="success.html" class="text-primary font-medium border-b-2 border-primary pb-1">Success Stories</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-primary transition-slow">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i data-feather="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div class="md:hidden hidden flex-col mt-4 space-y-2" id="mobile-menu">
+                <a href="index.html" class="px-3 py-2 hover:bg-blue-50 rounded">Home</a>
+                <a href="programs.html" class="px-3 py-2 hover:bg-blue-50 rounded">Programs</a>
+                <a href="doctors.html" class="px-3 py-2 hover:bg-blue-50 rounded">Doctors</a>
+                <a href="success.html" class="px-3 py-2 bg-blue-50 text-primary rounded">Success Stories</a>
+                <a href="contact.html" class="px-3 py-2 hover:bg-blue-50 rounded">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Real Success Stories</h1>
+            <p class="text-xl max-w-2xl mx-auto">Inspiring weight loss transformations from our Chennai patients</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4 text-gray-800">Transforming Lives in Chennai</h2>
+                <p class="text-gray-600">Our patients come from all walks of life but share one common goal - achieving sustainable weight loss and better health. Here are some of their inspiring journeys.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="testimonial-card bg-gray-50 rounded-xl overflow-hidden shadow-md p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/401" alt="Patient" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Rajeshwari S.</h3>
+                            <p class="text-gray-600 text-sm">Lost 22kg in 5 months</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"After trying every fad diet, I finally found a program that worked with my South Indian lifestyle. I lost weight without giving up my idlis and dosas!"</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="mr-1 h-4 w-4"></i>
+                        <span>March 2023</span>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 rounded-xl overflow-hidden shadow-md p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/402" alt="Patient" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Karthik M.</h3>
+                            <p class="text-gray-600 text-sm">Lost 18kg in 4 months</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"As a software engineer with long hours, I never thought I could lose weight. The metabolic program fit perfectly with my schedule and I'm healthier than ever."</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="mr-1 h-4 w-4"></i>
+                        <span>January 2023</span>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 rounded-xl overflow-hidden shadow-md p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/403" alt="Patient" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Meena R.</h3>
+                            <p class="text-gray-600 text-sm">Lost 15kg in 3 months</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Post-pregnancy weight was hard to lose until I found SlimChennai. Their gentle approach helped me shed kilos while breastfeeding safely."</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="mr-1 h-4 w-4"></i>
+                        <span>November 2022</span>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 rounded-xl overflow-hidden shadow-md p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/404" alt="Patient" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Arun K.</h3>
+                            <p class="text-gray-600 text-sm">Lost 25kg in 6 months</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"I reversed my diabetes with this program. The doctors didn't just help me lose weight, they educated me on managing my health long-term."</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="mr-1 h-4 w-4"></i>
+                        <span>August 2022</span>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 rounded-xl overflow-hidden shadow-md p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/405" alt="Patient" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Priya N.</h3>
+                            <p class="text-gray-600 text-sm">Lost 12kg in 3 months</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"The Indian diet plan was a game-changer. I learned how to make my favorite foods healthier without compromising on taste."</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="mr-1 h-4 w-4"></i>
+                        <span>June 2022</span>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-gray-50 rounded-xl overflow-hidden shadow-md p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/406" alt="Patient" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Suresh P.</h3>
+                            <p class="text-gray-600 text-sm">Lost 30kg in 8 months</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"After knee surgery, I needed to lose weight but couldn't exercise much. The team created a perfect plan that worked around my limitations."</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="mr-1 h-4 w-4"></i>
+                        <span>April 2022</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Video Testimonials</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-gray-200 rounded-xl overflow-hidden relative" style="padding-bottom: 56.25%;">
+                    <img src="http://static.photos/people/1200x630/501" alt="Video thumbnail" class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <div class="bg-white bg-opacity-80 rounded-full p-4">
+                            <i data-feather="play" class="text-primary h-8 w-8"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-200 rounded-xl overflow-hidden relative" style="padding-bottom: 56.25%;">
+                    <img src="http://static.photos/people/1200x630/502" alt="Video thumbnail" class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <div class="bg-white bg-opacity-80 rounded-full p-4">
+                            <i data-feather="play" class="text-primary h-8 w-8"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Before & After</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="relative mb-4 rounded-xl overflow-hidden">
+                        <div class="flex">
+                            <div class="w-1/2 border-r border-white">
+                                <img src="http://static.photos/people/640x360/601" alt="Before" class="w-full h-64 object-cover">
+                                <div class="bg-primary text-white py-1 text-sm font-bold">Before</div>
+                            </div>
+                            <div class="w-1/2">
+                                <img src="http://static.photos/people/640x360/602" alt="After" class="w-full h-64 object-cover">
+                                <div class="bg-secondary text-white py-1 text-sm font-bold">After</div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-1">Deepak - Lost 20kg</h3>
+                    <p class="text-gray-600 text-sm">6 months in Metabolic Program</p>
+                </div>
+                <div class="text-center">
+                    <div class="relative mb-4 rounded-xl overflow-hidden">
+                        <div class="flex">
+                            <div class="w-1/2 border-r border-white">
+                                <img src="http://static.photos/people/640x360/603" alt="Before" class="w-full h-64 object-cover">
+                                <div class="bg-primary text-white py-1 text-sm font-bold">Before</div>
+                            </div>
+                            <div class="w-1/2">
+                                <img src="http://static.photos/people/640x360/604" alt="After" class="w-full h-64 object-cover">
+                                <div class="bg-secondary text-white py-1 text-sm font-bold">After</div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-1">Anjali - Lost 15kg</h3>
+                    <p class="text-gray-600 text-sm">4 months in Indian Diet Program</p>
+                </div>
+                <div class="text-center">
+                    <div class="relative mb-4 rounded-xl overflow-hidden">
+                        <div class="flex">
+                            <div class="w-1/2 border-r border-white">
+                                <img src="http://static.photos/people/640x360/605" alt="Before" class="w-full h-64 object-cover">
+                                <div class="bg-primary text-white py-1 text-sm font-bold">Before</div>
+                            </div>
+                            <div class="w-1/2">
+                                <img src="http://static.photos/people/640x360/606" alt="After" class="w-full h-64 object-cover">
+                                <div class="bg-secondary text-white py-1 text-sm font-bold">After</div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-1">Vikram - Lost 28kg</h3>
+                    <p class="text-gray-600 text-sm">9 months in Premium Program</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-secondary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready for Your Transformation?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Join hundreds of happy patients who achieved their weight loss goals with our medically supervised programs.</p>
+            <a href="contact.html" class="inline-block bg-white text-secondary font-bold px-8 py-3 rounded-lg shadow-lg hover:bg-gray-100 transition-slow">Start Your Journey</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="activity" class="text-primary h-8 w-8"></i>
+                        <span class="text-xl font-bold">SlimChennai</span>
+                    </div>
+                    <p class="text-gray-400">Medically supervised weight loss programs in Chennai since 2015.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-slow">Home</a></li>
+                        <li><a href="programs.html" class="text-gray-400 hover:text-white transition-slow">Programs</a></li>
+                        <li><a href="doctors.html" class="text-gray-400 hover:text-white transition-slow">Our Doctors</a></li>
+                        <li><a href="success.html" class="text-gray-400 hover:text-white transition-slow">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="mr-2 h-4 w-4"></i>
+                            <span class="text-gray-400">No. 12, Health Street, Chennai</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 h-4 w-4"></i>
+                            <span class="text-gray-400">+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 h-4 w-4"></i>
+                            <span class="text-gray-400">info@slimchennai.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-slow"><i data-feather="youtube"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <a href="contact.html" class="inline-block bg-primary text-white font-bold px-4 py-2 rounded-lg hover:bg-blue-600 transition-slow">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 SlimChennai. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+
+        // Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
